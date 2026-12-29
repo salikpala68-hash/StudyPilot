@@ -1,0 +1,2 @@
+# StudyPilot
+Study tracker app
